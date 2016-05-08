@@ -1,1 +1,1 @@
-Welcome to the schismtracker wiki!
+See [Schism Tracker](Schism%20Tracker).

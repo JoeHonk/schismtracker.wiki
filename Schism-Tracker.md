@@ -53,5 +53,4 @@ For merely running the program, the above packages should be all you need. If yo
 - [TODO list](TODO)
 - [Contributions](Contributions)
 - [Schism Tracker users](Schism%20Tracker%20users)
-- /sc/ and /scdev/ – the message boards
 - [Links](Links)

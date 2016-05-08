@@ -2,7 +2,7 @@
 
 Meanwhile, here are a few highlights:
 
-- **Figure out how much of this list is actually up-to-date**
+- **Figure out how much of this list is actually up-to-date and add [GitHub issues](https://github.com/jangler/schismtracker/issues) for the outstanding items**
 - Migrate the whole wiki over here, properly
 - Fix keyjazz on the instrument list so it plays chords properly
 - Fix the system clipboard integration, as it is rather screwy

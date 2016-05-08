@@ -23,7 +23,7 @@
 - [Linux Multimedia Studio](http://lmms.sourceforge.net/) – Fruity Loops for Linux
 - [Extended Module Player](http://xmp.sourceforge.net/) – a module player/plugin with support for tons of file formats
 
-#### Useful sites
+## Useful sites
 
 - [Nectarine](http://www.scenemusic.net/) demoscene radio
 - [Mod Archive](http://modarchive.org/) – just what the name implies: an archive of mods. Huge.

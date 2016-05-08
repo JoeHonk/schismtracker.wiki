@@ -1,9 +1,8 @@
-*[Editor](https://github.com/jangler)'s note: The contents of this page were copied from the old schismtracker.org wiki. At the time of this writing, I have no idea how much of this information is up-to-date.*
-
 [Storlek](Storlek) has a huge file (around 1000 lines) listing a ton of features that need to be implemented, bugs to be fixed, notes about specific file formats, platforms, etc. etc. etc. Eventually, this file will be imported into some sort of proper bug tracker.
 
 Meanwhile, here are a few highlights:
 
+- **Figure out how much of this list is actually up-to-date**
 - Migrate the whole wiki over here, properly
 - Fix keyjazz on the instrument list so it plays chords properly
 - Fix the system clipboard integration, as it is rather screwy

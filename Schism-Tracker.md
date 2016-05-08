@@ -1,6 +1,6 @@
 Schism Tracker is a [free](free) reimplementation of [Impulse Tracker](Impulse%20Tracker), a program used to create high quality music without the requirements of specialized, expensive equipment, and with a unique "finger feel" that is difficult to replicate in part. The player is based on a highly modified version of the [Modplug](Modplug) engine, with a number of bugfixes and changes to [improve IT playback](Player%20abuse%20tests).
 
-Where Impulse Tracker was limited to i386-based systems running MS-DOS, Schism Tracker runs on almost any platform that [SDL](http://www.libsdl.org/) supports, and has been successfully built for [Linux](Linux), Mac OS X, Windows, FreeBSD, AmigaOS, BeOS, and even [the Wii](http://www.wiibrew.org/wiki/Schism_Tracker). Most development is currently done on 64-bit Linux. Schism will most likely build on *any* architecture supported by GCC4 (e.g. alpha, m68k, arm, etc.) but it will probably not be as well-optimized on many systems.
+Where Impulse Tracker was limited to i386-based systems running MS-DOS, Schism Tracker runs on almost any platform that [SDL](http://www.libsdl.org/) supports, and has been successfully built for Linux, Mac OS X, Windows, FreeBSD, AmigaOS, BeOS, and even [the Wii](http://www.wiibrew.org/wiki/Schism_Tracker). Most development is currently done on 64-bit Linux. Schism will most likely build on *any* architecture supported by GCC4 (e.g. alpha, m68k, arm, etc.) but it will probably not be as well-optimized on many systems.
 
 ## Download
 

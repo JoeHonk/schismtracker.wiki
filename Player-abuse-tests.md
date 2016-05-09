@@ -1,5 +1,3 @@
-*The "tables" below need to formatted better in order to be useful at all. See [this page](https://web.archive.org/web/20150227234209/http://schismtracker.org/wiki/Player%20abuse%20tests) for an example of what they __should__ look like.*
-
 This is a suite of tests of effects and settings that players tend to implement incorrectly. These are generally geared toward compatibility with [Impulse Tracker](Impulse%20Tracker), and many of these tests are specific to the IT format.
 
 The .wav files included are generated directly from the disk writer for Impulse Tracker v2.14p5, the latest publicly available version. Any player that claims to be IT-compatible should be producing (nearly) the same results. Of course, some variance is acceptable due to different resampling, noise reduction algorithms, etc. — bitwise-exact output is not the goal, identical playback is.
@@ -10,11 +8,27 @@ Note that only the first play through the song is relevant. Since IT doesn't res
 
 The first step in achieving better playback is to follow the flowchart and effect notes in [ITTECH.TXT](ITTECH.TXT). Processing everything in the same fashion as IT will help to eliminate many common bugs.
 
-Test modules
+In the tables below, normal text means that a player passes the test. ~~Deleted~~ text means that the player failed the test. *Italic* text means that the player does something in between, or has some other caveat.
+
+## Test modules
 
 #### Arpeggio and pitch slide
 
-    01.	Arpeggio and pitch slide	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>01.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td>mikit</td>
+  <td>xmp</td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 Some players handle arpeggio incorrectly, storing and manipulating the original pitch of the note instead of modifying the current pitch. While this has no effect with "normal" uses of arpeggio, it causes strange problems when combining arpeggio and a pitch bend.
 
@@ -26,7 +40,21 @@ Lastly, note that the arpeggio is set on the first row, prior to the note. Certa
 
 #### Arpeggio with no value
 
-    02.	Arpeggio with no value	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>02.</b></td>
+  <td>schism</td>
+  <td>chibi</td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td>mikit</td>
+  <td>xmp</td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 *(__Note:__ make sure the previous test passes before trying this one.)*
 
@@ -34,7 +62,21 @@ If this test plays correctly, both notes will sound the same, bending downward s
 
 #### Compatible Gxx off
 
-    03.	Compatible Gxx off	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>03.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td>mikit</td>
+  <td>xmp</td>
+  <td>fmod</td>
+</tr></table>
 
 Impulse Tracker links the effect memories for Exx, Fxx, and Gxx together if "Compatible Gxx" in NOT enabled in the file header. In other formats, portamento to note is entirely separate from pitch slide up/down. Several players that claim to be IT-compatible do not check this flag, and always store the last Gxx value separately.
 
@@ -42,13 +84,41 @@ When this test is played correctly, the first note will bend up, down, and back 
 
 #### Compatible Gxx on
 
-    04.	Compatible Gxx on	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>04.</b></td>
+  <td>schism</td>
+  <td>chibi</td>
+  <td>openmpt</td>
+  <td>libmodplug</td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td>mikmod</td>
+  <td><del>mikit</del></td>
+  <td>xmp</td>
+  <td>fmod</td>
+</tr></table>
 
 If this test is played correctly, the first note will slide up and back down once, and the final series should play four distinct notes. If the first note slides up again, either (a) the player is testing the flag incorrectly (Gxx memory is only linked if the flag is *not* set), or (b) the effect memory values are not set to zero at start of playback.
 
 #### Gxx, fine slides, effect memory
 
-    05.	Gxx, fine slides, effect memory	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>05.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td>mikit</td>
+  <td>xmp</td>
+  <td>fmod</td>
+</tr></table>
 
 *(__Note:__ make sure the Compatible Gxx flag is handled correctly before performing this test.)*
 
@@ -56,7 +126,21 @@ EFx and FFx are handled as fine slides even if the effect value was set by a Gxx
 
 #### Volume column and fine slides
 
-    06.	Volume column and fine slides	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>06.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td>xmp</td>
+  <td><i>fmod</i></td>
+</tr></table>
 
 Impulse Tracker's handling of volume column pitch slides along with its normal effect memory is rather odd. While the two do share their effect memory, fine slides are not handled in the volume column.
 
@@ -68,7 +152,21 @@ When this test is played 100% correctly, the note will slide very slightly downw
 
 #### Note cut with sample
 
-    07.	Note cut with sample	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>07.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td>libmodplug</td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td>xmp</td>
+  <td>fmod</td>
+</tr></table>
 
 Some players ignore sample numbers next to a note cut. When handled correctly, this test should play a square wave, cut it, and then play the noise sample.
 
@@ -76,7 +174,21 @@ If this test is not handled correctly, make sure samples are checked regardless 
 
 #### Out-of-range note delays
 
-    08.	Out-of-range note delays	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>08.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td><del>bassmod</del></td>
+  <td><del>dumb</del></td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td>xmp</td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 This test is to make sure note delay is handled correctly if the delay value is out of range. The correct behavior is to act as if the entire row is empty. Some players ignore the delay value and play the note on the first tick.
 
@@ -86,13 +198,41 @@ When played correctly, this should play the first *three* notes using the square
 
 #### Sample change with no note
 
-    09.	Sample change with no note	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>09.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td>xmp</td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 If a sample number is given without a note, Impulse Tracker will play the old note with the new sample. This test should play the same beat twice, *exactly the same way* both times. Players which do not handle sample changes correctly will produce various interesting (but nonetheless incorrect!) results for the second measure.
 
 #### Pattern loop
 
-    10.	Pattern loop	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>10.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td>xmp</td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 The pattern loop effect is quite complicated to handle, especially when dealing with multiple channels. Possibly the most important fact to realize is that *no channel's pattern loop affects any other channel* — each loop's processing should be entirely contained to the channel the effect is in.
 
@@ -116,7 +256,21 @@ When correctly played, this test should produce a drum beat, slightly syncopated
 
 #### Infinite loop exploit
 
-    11.	Infinite loop exploit	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>11.</b></td>
+  <td>schism</td>
+  <td>chibi</td>
+  <td>openmpt</td>
+  <td>libmodplug</td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td><del>dumb</del></td>
+  <td>ocp</td>
+  <td>mikmod</td>
+  <td>mikit</td>
+  <td>xmp</td>
+  <td>fmod</td>
+</tr></table>
 
 *(**Note:** on this test, "fail" status is given for players which deadlock while loading or calculating the duration, and is not based on actual playback behavior. Incidentally, this will cause Impulse Tracker to freeze.)*
 
@@ -126,7 +280,21 @@ The first problem here is the duplicated loopback effect on the first channel; t
 
 #### Tremor effect
 
-    12.	Tremor effect	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>12.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td><del>bassmod</del></td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 Tremor is probably one of the least predictably implemented effects. Every player seems to have a different idea of what it's supposed to do. Rather than try to explain every player's implementation and risk confusing things even further, we'll simply stick with describing what Impulse Tracker does.
 
@@ -142,7 +310,21 @@ When this test is played correctly, both notes should play at exactly the same i
 
 #### Tremor with old effects
 
-    13.	Tremor with old effects	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>13.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td><del>bassmod</del></td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 Just when you think you've figured out tremor, guess what – it's even more annoying. With Old Effects enabled, all *non-zero* values are incremented, so I40 with old effects means play for five ticks, and turn off for one; I51 means play for six and off for two.
 
@@ -150,7 +332,21 @@ When this test is played correctly, both notes should play at exactly the same i
 
 #### Ping-pong loop and sample number
 
-    14.	Ping-pong loop and sample number	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>14.</b></td>
+  <td>schism</td>
+  <td>chibi</td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td>mikmod</td>
+  <td>mikit</td>
+  <td>xmp</td>
+  <td>fmod</td>
+</tr></table>
 
 A lone sample number should not reset ping pong loop direction.
 
@@ -158,7 +354,21 @@ In this test, the sample should loop back and forth in both cases. If the sample
 
 #### Retrigger
 
-    15.	Retrigger	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>15.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 The retrig effect, in theory, should create an internal counter that decrements from the "speed" value (the 'y' in Qxy) until it reaches zero, at which point it resets. This timer should be unaffected by changes in the retrig speed – that is, beginning a retrig and then changing the speed prior to the next retrig point should not affect the timing of the next note. Additionally, retrig is entirely independent of song speed, and the counter should reset when a new note is played.
 
@@ -168,7 +378,21 @@ As a side note, I would like to point out that the bassdrum sample uses a silent
 
 #### Global volume
 
-    16.	Global volume	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>16.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td><del>bassmod</del></td>
+  <td><del>dumb</del></td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td>mikit</td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 This test checks the overall handling of the global volume (Vxx) and global volume slide (Wxx) effects. If played properly, both notes should fade in from silence to full volume, back to silence, and then fade in and out a second time. (Note that the volume should be fading to and from *maximum*, i.e. two W80 effects at speed 9 should change the volume from 0 to 128.)
 
@@ -182,7 +406,21 @@ Finally, the previous value for the global volume slide effect is saved per chan
 
 #### Pattern row delay
 
-    17.	Pattern row delay	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>17.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td><del>openmpt</del></td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td><del>bassmod</del></td>
+  <td><del>dumb</del></td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 Impulse Tracker has a slightly idiosyncratic way of handling the row delay and note delay effects, and it's not very clearly explained in [ITTECH.TXT](ITTECH.TXT). In fact, row delay *is* mentioned briefly, albeit in a rather obscure manner, and it's easy to glance over it. Considering this, it comes as no surprise that this is one of the most strangely and hackishly implemented behaviors, so much that pretty much everyone has written it off as an IT replayer bug.
 
@@ -196,7 +434,21 @@ This test plays sets of alternating bassdrum and snare, followed by a short drum
 
 #### Sample number causes new note
 
-    18.	Sample number causes new note	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>18.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td>mikit</td>
+  <td>xmp</td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 A sample number encountered when no note is playing should restart the last sample played, and at the same pitch. Additionally, a note cut should clear the channel's state, thereby disabling this behavior.
 
@@ -204,7 +456,21 @@ This song should play six notes, with the last three an octave higher than the f
 
 #### Random waveform
 
-    19.	Random waveform	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>19.</b></td>
+  <td>schism</td>
+  <td>chibi</td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td><del>dumb</del></td>
+  <td><i>ocp</i></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 The random waveform for vibrato/tremolo/panbrello should *not* use a static lookup table, but should be based on some form of random number generator. Particularly, each playing channel should have a different value sequence.
 
@@ -214,7 +480,21 @@ Correct playback of this song should result in three stereo effects. It might al
 
 #### Pan swing and set panning effect
 
-    20.	Pan swing and set panning effect	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>20.</b></td>
+  <td>schism</td>
+  <td>chibi</td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td><del>dumb</del></td>
+  <td><del>ocp</del></td>
+  <td>mikmod</td>
+  <td>mikit</td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 A couple of brief notes about instrument pan swing:
 
@@ -237,7 +517,21 @@ This test should play sets of notes with:
 
 #### Pitch slide limits
 
-    21.	Pitch slide limits	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>21.</b></td>
+  <td><del>schism</del></td>
+  <td>chibi</td>
+  <td><del>openmpt</del></td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td>dumb</td>
+  <td>ocp</td>
+  <td>mikmod</td>
+  <td>mikit</td>
+  <td><del>xmp</del></td>
+  <td>fmod</td>
+</tr></table>
 
 Impulse Tracker always increases (or decreases, of course) the pitch of a note with a pitch slide, with no limit on either the pitch of the note or the amount of increment.
 
@@ -245,7 +539,21 @@ An odd side effect of this test is the harmonic strangeness resulting from playi
 
 #### Zero value for note cut and note delay
 
-    22.	Zero value for note cut and note delay	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>22.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td><del>bassmod</del></td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td>xmp</td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 Impulse Tracker handles SD0 and SC0 as SD1 and SC1, respectively. (As a side note, Scream Tracker 3 ignores notes with SD0 completely, and doesn't cut notes at all with SC0.)
 
@@ -253,7 +561,21 @@ If these effects are handled correctly, the notes on the first row should trigge
 
 ####  Portamento with no note
 
-    23.	Portamento with no note	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>23.</b></td>
+  <td>schism</td>
+  <td><del>chibi</del></td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td><del>bassmod</del></td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td><del>xmp</del></td>
+  <td>fmod</td>
+</tr></table>
 
 Stray portamento effects with no target note should do nothing. Relatedly, a portamento should clear the target note when it is reached.
 
@@ -261,13 +583,41 @@ The first section of this test should first play the same increasing tone three 
 
 ####  Short envelope loops
 
-    24.	Short envelope loops	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>24.</b></td>
+  <td>schism</td>
+  <td>chibi</td>
+  <td>openmpt</td>
+  <td><del>libmodplug</del></td>
+  <td>xmplay</td>
+  <td>bassmod</td>
+  <td><del>dumb</del></td>
+  <td>ocp</td>
+  <td><del>mikmod</del></td>
+  <td>mikit</td>
+  <td><del>xmp</del></td>
+  <td>fmod</td>
+</tr></table>
 
 Envelope loops should include both of the loop points. Each instrument in this test should play differently: first with no envelope, then a stuttering effect, a rapid left/right pan shift, and finally an arpeggio effect.
 
 #### Portamento and pitch slide
 
-    25.	Portamento and pitch slide	schism	chibi	openmpt	libmodplug	xmplay	bassmod	dumb	ocp	mikmod	mikit	xmp	fmod
+<table><tr>
+  <td><b>25.</b></td>
+  <td><del>schism</del></td>
+  <td><del>chibi</del></td>
+  <td><del>openmpt</del></td>
+  <td><del>libmodplug</del></td>
+  <td><del>xmplay</del></td>
+  <td><del>bassmod</del></td>
+  <td>dumb</td>
+  <td><del>ocp</del></td>
+  <td><del>mikmod</del></td>
+  <td><del>mikit</del></td>
+  <td><del>xmp</del></td>
+  <td><del>fmod</del></td>
+</tr></table>
 
 The first two segments of this test should both play identically, with a slight downward slide followed by a faster slide back up, and then remain at the starting pitch. The third and fourth are provided primarily for reference for possible misimplementations. (The third slides down and then continually rises; the fourth slides down slightly and then plays a constant pitch.)
 
@@ -291,6 +641,8 @@ For reference, the above results were tested with:
 - MikIT 1.00-Linux
 - XMP 3.2.0
 - FMOD Ex 4.24.07
+
+If you would like to submit test results for a newer version of a player, download the tarball linked at the bottom of this page and run the test suite on whatever version of the player you currently have (preferably the latest stable version).
 
 ## Version history
 

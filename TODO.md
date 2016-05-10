@@ -19,7 +19,6 @@ Meanwhile, here are a few highlights:
 - Some more obscure instrument-list functions are still unimplemented or half-implemented
 - ToastyX has been complaining about the volume apparently being very different on OS X than elsewhere. I can't confirm this and other people haven't had the same problem.
 - Handle multiple sound cards in a sensible manner, maybe with a device selection list on Shift-F5
-- Support importing samples from mp3/m4a/ogg/flac files
 - Add a generic "list" widget type, and rewrite all lists to use it
 - Rewrite the widget drawing code to support true resizing, instead of just scaling the window (but still permit scaling)
 - Rewrite the screen drawing code to support different-sized fonts, and maybe TrueType

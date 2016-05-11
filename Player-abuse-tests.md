@@ -352,7 +352,7 @@ four times.
   <td>fmod</td>
 </tr></table>
 
-*(**Note:** on this test, "fail" status is given for players which deadlock
+*(__Note:__ on this test, "fail" status is given for players which deadlock
 while loading or calculating the duration, and is not based on actual playback
 behavior. Incidentally, this will cause Impulse Tracker to freeze.)*
 

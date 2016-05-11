@@ -1,6 +1,10 @@
-ITTECH.TXT defines the structure of the .IT file format, various notes on reading files, handling effects, and other extremely useful information about writing an IT player. Straight from Jeffrey Lim, it is the definitive reference on how to implement the format successfully.
+ITTECH.TXT defines the structure of the .IT file format, various notes on
+reading files, handling effects, and other extremely useful information about
+writing an IT player. Straight from Jeffrey Lim, it is the definitive reference
+on how to implement the format successfully.
 
-Following is a nearly verbatim copy of ITTECH.TXT as taken from Impulse Tracker 2.14p5. The only changes were to split it into sections.
+Following is a nearly verbatim copy of ITTECH.TXT as taken from Impulse Tracker
+2.14p5. The only changes were to split it into sections.
 
 ## Impulse Header Layout
 

@@ -1,1 +1,0 @@
-JosepMa is the lead developer of [Psycle](http://psycle.wikia.com/wiki/Psycle), and also the person responsible for the functioning Windows builds of Schism Tracker. Huzzah!

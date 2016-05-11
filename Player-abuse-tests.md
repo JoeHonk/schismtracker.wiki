@@ -820,7 +820,7 @@ first.
 
 For reference, the above results were tested with:
 
-- Schism Tracker 20090728
+- Schism Tracker 20160511
 - Chibi Tracker 1.3
 - OpenMPT 1.18.02.00
 - libmodplug 0.8.7 (Linux GStreamer plugin)

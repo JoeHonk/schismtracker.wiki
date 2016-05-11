@@ -264,7 +264,7 @@ the last note should be played with the noise sample.
 
 <table><tr>
   <td><b>09.</b></td>
-  <td>schism</td>
+  <td><del>schism</del></td>
   <td><del>chibi</del></td>
   <td>openmpt</td>
   <td><del>libmodplug</del></td>
@@ -682,7 +682,7 @@ This test should play sets of notes with:
 
 <table><tr>
   <td><b>21.</b></td>
-  <td><del>schism</del></td>
+  <td>schism</td>
   <td>chibi</td>
   <td><del>openmpt</del></td>
   <td><del>libmodplug</del></td>

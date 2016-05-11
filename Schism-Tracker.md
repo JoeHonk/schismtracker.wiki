@@ -4,7 +4,7 @@ Where Impulse Tracker was limited to i386-based systems running MS-DOS, Schism T
 
 ## Download
 
-[Storlek](Storlek)'s packages are built from the source snapshot, so the date updated for the snapshot applies for the other packages as well.
+[Storlek](Storlek)'s packages are built from the source tar.bz2, so the date updated for the snapshot applies for the other packages as well.
 
 - [Git snapshot](https://github.com/jangler/schismtracker/archive/master.zip)
   - Straight from the [repository](https://github.com/jangler/schismtracker)

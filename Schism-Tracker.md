@@ -19,6 +19,9 @@ well-optimized on many systems.
 
 - [Git snapshot](https://github.com/jangler/schismtracker/archive/master.zip)
   - Straight from the [repository](https://github.com/jangler/schismtracker)
+- [Windows, OS X, and Linux
+	builds](https://github.com/jangler/schismtracker/releases)
+  - Built from the latest release from this repository
 - [FreeBSD port](http://www.freshports.org/audio/schism/)
   - Port by ehaupt
 - [Gentoo ebuild](https://web.archive.org/web/20150222131851/http://schismtracker.org/wiki/Gentoo%20ebuild)

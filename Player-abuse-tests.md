@@ -236,7 +236,7 @@ of the note's value.
   <td><b>08.</b></td>
   <td>schism</td>
   <td><del>chibi</del></td>
-  <td>openmpt</td>
+  <td><del>openmpt</del></td>
   <td><del>libmodplug</del></td>
   <td>xmplay</td>
   <td><del>bassmod</del></td>
@@ -491,11 +491,19 @@ retrig point should not affect the timing of the next note. Additionally,
 retrig is entirely independent of song speed, and the counter should reset when
 a new note is played.
 
-The bassdrum and snare should be perfectly in sync in both pattern 0 and pattern 1.
+The bassdrum and snare should be perfectly in sync in both pattern 0 and
+pattern 1.
 
-The bassdrum sample in pattern 0 uses a silent loop at the end. This is a workaround for Impulse Tracker's behavior of ignoring the retrig effect if no note is currently playing in the channel. Some people seem to have misinterpreted this, coming to the conclusion that retrig values greater than the song speed are ignored. 
+The bassdrum sample in pattern 0 uses a silent loop at the end. This is a
+workaround for Impulse Tracker's behavior of ignoring the retrig effect if no
+note is currently playing in the channel. Some people seem to have
+misinterpreted this, coming to the conclusion that retrig values greater than
+the song speed are ignored.
 
-Pattern 1 tests to make sure this behaviour is handled correctly - this pattern uses a bassdrum sample without a silent loop at the end, and if the retrig effect _isn't_ ignored there will be some errant bassdrum hits caused by the sample retriggering despite having ended. 
+Pattern 1 tests to make sure this behaviour is handled correctly - this pattern
+uses a bassdrum sample without a silent loop at the end, and if the retrig
+effect _isn't_ ignored there will be some errant bassdrum hits caused by the
+sample retriggering despite having ended.
 
 #### Global volume
 
@@ -503,7 +511,7 @@ Pattern 1 tests to make sure this behaviour is handled correctly - this pattern 
   <td><b>16.</b></td>
   <td>schism</td>
   <td><del>chibi</del></td>
-  <td>openmpt</td>
+  <td><del>openmpt</del></td>
   <td><del>libmodplug</del></td>
   <td>xmplay</td>
   <td><del>bassmod</del></td>
@@ -542,7 +550,7 @@ Finally, the previous value for the global volume slide effect is saved per chan
   <td><b>17.</b></td>
   <td>schism</td>
   <td><del>chibi</del></td>
-  <td><del>openmpt</del></td>
+  <td>openmpt</td>
   <td><del>libmodplug</del></td>
   <td>xmplay</td>
   <td><del>bassmod</del></td>
@@ -685,7 +693,7 @@ This test should play sets of notes with:
   <td><b>21.</b></td>
   <td>schism</td>
   <td>chibi</td>
-  <td><del>openmpt</del></td>
+  <td>openmpt</td>
   <td><del>libmodplug</del></td>
   <td>xmplay</td>
   <td>bassmod</td>
@@ -825,9 +833,9 @@ details.
 
 For reference, the above results were tested with:
 
-- Schism Tracker 20160511
+- Schism Tracker 20160513
 - Chibi Tracker 1.3
-- OpenMPT 1.18.02.00
+- OpenMPT 1.25.02.00
 - libmodplug 0.8.7 (Linux GStreamer plugin)
 - XMPlay 3.5
 - BASSMOD 2.0-Linux
@@ -861,6 +869,6 @@ stable version).
 
 ## External links
 
-- [Download](https://web.archive.org/web/20150227234209/http://schismtracker.org/abuse/player-abuse-tests.tar.bz2)
+- [Download](http://jangler.info/dl/player-abuse-tests.zip)
 - [tracker_notes.txt from xmp](http://xmp.git.sourceforge.net/git/gitweb.cgi?p=xmp/xmp;a=blob;f=docs/tracker_notes.txt)
 	- lots of notes comparing playback of different trackers

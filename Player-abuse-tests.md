@@ -816,6 +816,10 @@ the volume column effects last; note how the G04 needs to be placed on the next
 row after the F1 in the second segment in order to mirror the behavior of the
 first.
 
+Additionally, Impulse Tracker handles shared effect memory in a very strange
+way – see [issue #3](https://github.com/jangler/schismtracker/issues/3) for
+details.
+
 ## Application versions tested
 
 For reference, the above results were tested with:

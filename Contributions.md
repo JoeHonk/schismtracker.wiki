@@ -11,7 +11,7 @@
 	bribe the neighbors so they don't call the cops when we have the speakers
 	turned up too loud.
 
-*Editor's note: [Storlek](Storlek) has been the primary developer of this
+*Editor's note: [Storlek](https://twitter.com/SwedishForSize) has been the primary developer of this
 software and is most likely the developer who would benefit most from
 donations. [Please direct all monetary contributions to
 them!](https://www.patreon.com/Storlek?ty=h)*

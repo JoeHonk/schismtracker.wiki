@@ -17,20 +17,8 @@ well-optimized on many systems.
 
 ## Download
 
-[Storlek](https://bitbucket.org/Storlek/)'s packages are built from the source
-tar.bz2, so the date updated for the source applies for the other packages as
-well.
-
 - [Git snapshot](https://github.com/jangler/schismtracker/archive/master.zip)
   - Straight from the [repository](https://github.com/jangler/schismtracker)
-- [Source tar.bz2](https://web.archive.org/web/20150222131851/http://schismtracker.org/dl/schismtracker-20120105.tar.bz2)
-  - Updated **05 January 2012**
-- [Windows build](http://psycle.free.fr/josepma/SchismTracker-win32-20141103-mingw481.zip) – 20141103
-  - Contributed by JosepMa
-- [Mac OS X universal build](https://web.archive.org/web/20150222131851/http://schismtracker.org/dl/schismtracker-20120105-macosx.zip)
-  - Built by Storlek
-- [Linux i686 build](https://web.archive.org/web/20150222131851/http://schismtracker.org/dl/schismtracker-20120105-linux-i686.tar.bz2)
-  - Built by Storlek
 - [FreeBSD port](http://www.freshports.org/audio/schism/)
   - Port by ehaupt
 - [Gentoo ebuild](https://web.archive.org/web/20150222131851/http://schismtracker.org/wiki/Gentoo%20ebuild)

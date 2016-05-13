@@ -491,10 +491,11 @@ retrig point should not affect the timing of the next note. Additionally,
 retrig is entirely independent of song speed, and the counter should reset when
 a new note is played.
 
-As a side note, I would like to point out that the bassdrum sample uses a silent loop at the end. This is a workaround for Impulse Tracker's behavior of ignoring the retrig effect if no note is currently playing in the channel. Some people seem to have misinterpreted this, coming to the conclusion that retrig values greater than the song speed are ignored. However, this behavior is rather inconvenient when dealing with very short samples. I encourage the authors of other players to treat this behavior as a bug in Impulse Tracker's playback engine and retrigger notes when the timer expires regardless of the current state of the channel.
+The bassdrum and snare should be perfectly in sync in both pattern 0 and pattern 1.
 
-*Modplug both loads the song incorrectly due to ignoring the initial tempo of
-31, and also mishandles the effect.*
+The bassdrum sample in pattern 0 uses a silent loop at the end. This is a workaround for Impulse Tracker's behavior of ignoring the retrig effect if no note is currently playing in the channel. Some people seem to have misinterpreted this, coming to the conclusion that retrig values greater than the song speed are ignored. 
+
+Pattern 1 tests to make sure this behaviour is handled correctly - this pattern uses a bassdrum sample without a silent loop at the end, and if the retrig effect _isn't_ ignored there will be some errant bassdrum hits caused by the sample retriggering despite having ended. 
 
 #### Global volume
 

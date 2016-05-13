@@ -470,17 +470,8 @@ unnecessarily.
 <table><tr>
   <td><b>15.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
-  <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
-  <td><del>mikmod</del></td>
-  <td><del>mikit</del></td>
-  <td><del>xmp</del></td>
-  <td><del>fmod</del></td>
 </tr></table>
 
 The retrig effect, in theory, should create an internal counter that decrements

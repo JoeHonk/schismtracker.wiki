@@ -857,6 +857,8 @@ stable version).
 	made #23 somewhat more thorough; replaced #13 with a new test; added #25
 - 20090801: Modified #1 to check that arpeggio is still set if no note was
 	playing; added more stuff to #3 and #4; replaced #13 again.
+- 20160513: Modified #15 to also check that retrig effect is correctly ignored
+	if sample playback has ended.
 
 ## External links
 

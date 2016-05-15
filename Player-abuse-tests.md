@@ -11,9 +11,8 @@ algorithms, etc. — bitwise-exact output is not the goal, identical playback is
 
 Keep in mind, most of these tests are fairly obscure, and some are highly
 unlikely to come up in practice, so *most* players don't get them all correct.
-Even the "balls-on accurate" XMPlay fails some of these. However, if a player
-is failing a large portion of them, there's a good chance that it's not going
-to play "normal" songs acceptably either.
+However, if a player is failing a large portion of them, there's a good chance
+that it's not going to play "normal" songs acceptably either.
 
 Note that only the first play through the song is relevant. Since IT doesn't
 reset channel settings when the song loops, some tests that expect the channels
@@ -35,14 +34,14 @@ that the player does something in between, or has some other caveat.
 <table><tr>
   <td><b>01.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td>mikit</td>
   <td>xmp</td>
   <td><del>fmod</del></td>
@@ -72,14 +71,14 @@ note is playing.
 <table><tr>
   <td><b>02.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td>mikit</td>
   <td>xmp</td>
   <td><del>fmod</del></td>
@@ -100,14 +99,14 @@ third tick.
 <table><tr>
   <td><b>03.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td>mikit</td>
   <td>xmp</td>
   <td>fmod</td>
@@ -129,14 +128,14 @@ final pitch slide in the first part, or will "snap" the final notes.
 <table><tr>
   <td><b>04.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td>libmodplug</td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td>libmodplug</td>
   <td>mikmod</td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td><del>mikit</del></td>
   <td>xmp</td>
   <td>fmod</td>
@@ -153,14 +152,14 @@ values are not set to zero at start of playback.
 <table><tr>
   <td><b>05.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td>mikit</td>
   <td>xmp</td>
   <td>fmod</td>
@@ -180,14 +179,14 @@ handling the effect correctly.
 <table><tr>
   <td><b>06.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td><del>mikit</del></td>
   <td>xmp</td>
   <td><i>fmod</i></td>
@@ -211,14 +210,14 @@ behavior but is incorrectly limiting sample pitches.*
 <table><tr>
   <td><b>07.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td>libmodplug</td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td>libmodplug</td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td><del>mikit</del></td>
   <td>xmp</td>
   <td>fmod</td>
@@ -235,14 +234,14 @@ of the note's value.
 <table><tr>
   <td><b>08.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td><del>openmpt</del></td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td><del>bassmod</del></td>
   <td><del>dumb</del></td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td>ocp</td>
   <td><del>mikit</del></td>
   <td>xmp</td>
   <td><del>fmod</del></td>
@@ -265,14 +264,14 @@ the last note should be played with the noise sample.
 <table><tr>
   <td><b>09.</b></td>
   <td><del>schism</del></td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td><del>mikit</del></td>
   <td>xmp</td>
   <td><del>fmod</del></td>
@@ -289,14 +288,14 @@ second measure.
 <table><tr>
   <td><b>10.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td><del>mikit</del></td>
   <td>xmp</td>
   <td><del>fmod</del></td>
@@ -339,14 +338,14 @@ four times.
 <table><tr>
   <td><b>11.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td>libmodplug</td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td><del>dumb</del></td>
-  <td>ocp</td>
+  <td>libmodplug</td>
   <td>mikmod</td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td>mikit</td>
   <td>xmp</td>
   <td>fmod</td>
@@ -375,14 +374,14 @@ creating an infinite loop situation. Even Impulse Tracker gets snagged by this.
 <table><tr>
   <td><b>12.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td><del>bassmod</del></td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td><del>ocp</del></td>
   <td><del>mikit</del></td>
   <td><del>xmp</del></td>
   <td><del>fmod</del></td>
@@ -420,14 +419,14 @@ intervals.
 <table><tr>
   <td><b>13.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td><del>bassmod</del></td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td><del>ocp</del></td>
   <td><del>mikit</del></td>
   <td><del>xmp</del></td>
   <td><del>fmod</del></td>
@@ -446,14 +445,14 @@ intervals.
 <table><tr>
   <td><b>14.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td>mikmod</td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td><del>ocp</del></td>
   <td>mikit</td>
   <td>xmp</td>
   <td>fmod</td>
@@ -471,6 +470,7 @@ unnecessarily.
   <td><b>15.</b></td>
   <td>schism</td>
   <td>openmpt</td>
+  <td>xmplay</td>
   <td>dumb</td>
 </tr></table>
 
@@ -501,14 +501,14 @@ sample retriggering despite having ended.
 <table><tr>
   <td><b>16.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td><del>openmpt</del></td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td><del>bassmod</del></td>
   <td><del>dumb</del></td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td>ocp</td>
   <td>mikit</td>
   <td><del>xmp</del></td>
   <td><del>fmod</del></td>
@@ -540,14 +540,14 @@ Finally, the previous value for the global volume slide effect is saved per chan
 <table><tr>
   <td><b>17.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td><del>bassmod</del></td>
   <td><del>dumb</del></td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td><del>ocp</del></td>
   <td><del>mikit</del></td>
   <td><del>xmp</del></td>
   <td><del>fmod</del></td>
@@ -590,14 +590,14 @@ times before each respective snare drum.
 <table><tr>
   <td><b>18.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td>bassmod</td>
+  <td><del>ocp</del></td>
   <td>mikit</td>
   <td>xmp</td>
   <td><del>fmod</del></td>
@@ -615,14 +615,14 @@ first three.
 <table><tr>
   <td><b>19.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td><del>dumb</del></td>
-  <td><i>ocp</i></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td><i>ocp</i></td>
   <td><del>mikit</del></td>
   <td><del>xmp</del></td>
   <td><del>fmod</del></td>
@@ -643,14 +643,14 @@ Tracker's info page detail view (page up from the sample VU meters).
 <table><tr>
   <td><b>20.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td><del>dumb</del></td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td>mikmod</td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td><del>ocp</del></td>
   <td>mikit</td>
   <td><del>xmp</del></td>
   <td><del>fmod</del></td>
@@ -683,14 +683,14 @@ This test should play sets of notes with:
 <table><tr>
   <td><b>21.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td>dumb</td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td>mikmod</td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td>mikit</td>
   <td><del>xmp</del></td>
   <td>fmod</td>
@@ -713,14 +713,14 @@ consistent) is that the frequency is changed at each step.
 <table><tr>
   <td><b>22.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td><del>bassmod</del></td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td><del>ocp</del></td>
   <td><del>mikit</del></td>
   <td>xmp</td>
   <td><del>fmod</del></td>
@@ -739,14 +739,14 @@ sets should both play identically and cut the notes after playing for one tick.
 <table><tr>
   <td><b>23.</b></td>
   <td>schism</td>
-  <td><del>chibi</del></td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td><del>bassmod</del></td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td><del>ocp</del></td>
   <td><del>mikit</del></td>
   <td><del>xmp</del></td>
   <td>fmod</td>
@@ -765,14 +765,14 @@ octave lower than it started.
 <table><tr>
   <td><b>24.</b></td>
   <td>schism</td>
-  <td>chibi</td>
   <td>openmpt</td>
-  <td><del>libmodplug</del></td>
   <td>xmplay</td>
-  <td>bassmod</td>
   <td><del>dumb</del></td>
-  <td>ocp</td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td>chibi</td>
+  <td>bassmod</td>
+  <td>ocp</td>
   <td>mikit</td>
   <td><del>xmp</del></td>
   <td>fmod</td>
@@ -787,14 +787,14 @@ a rapid left/right pan shift, and finally an arpeggio effect.
 <table><tr>
   <td><b>25.</b></td>
   <td><del>schism</del></td>
-  <td><del>chibi</del></td>
   <td><del>openmpt</del></td>
-  <td><del>libmodplug</del></td>
-  <td><del>xmplay</del></td>
-  <td><del>bassmod</del></td>
+  <td>xmplay</td>
   <td>dumb</td>
-  <td><del>ocp</del></td>
+  <td><del>libmodplug</del></td>
   <td><del>mikmod</del></td>
+  <td><del>chibi</del></td>
+  <td><del>bassmod</del></td>
+  <td><del>ocp</del></td>
   <td><del>mikit</del></td>
   <td><del>xmp</del></td>
   <td><del>fmod</del></td>
@@ -825,14 +825,14 @@ details.
 For reference, the above results were tested with:
 
 - Schism Tracker 20160513
-- Chibi Tracker 1.3
 - OpenMPT 1.25.02.00
-- libmodplug 0.8.7 (Linux GStreamer plugin)
-- XMPlay 3.5
-- BASSMOD 2.0-Linux
+- XMPlay 3.8.2.3
 - DUMB 0.9.3
-- Open Cubic Player 0.1.17
+- libmodplug 0.8.7 (Linux GStreamer plugin)
 - MikMod 3.2.2-beta1
+- Chibi Tracker 1.3
+- BASSMOD 2.0-Linux
+- Open Cubic Player 0.1.17
 - MikIT 1.00-Linux
 - XMP 3.2.0
 - FMOD Ex 4.24.07

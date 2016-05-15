@@ -263,7 +263,7 @@ the last note should be played with the noise sample.
 
 <table><tr>
   <td><b>09.</b></td>
-  <td><del>schism</del></td>
+  <td>schism</td>
   <td>openmpt</td>
   <td>xmplay</td>
   <td>dumb</td>

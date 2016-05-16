@@ -34,7 +34,7 @@ instead.
 
 #### Can I load my `font.cfg` file from my Impulse Tracker folder?
 
-Not really, no. There's a [config option](https://github.com/jangler/schismtracker/blob/master/docs/configuration.md)
+Not really, no. There's a [config option](https://github.com/schismtracker/schismtracker/blob/master/docs/configuration.md)
 to change the font file, but it's limited to within Schism Tracker's settings
 directory. It might be possible to "trick" it, e.g.
 `font=../../../../../../../../dos/it214/font.cfg`, but whether this sort of
@@ -45,7 +45,7 @@ TODO list.
 
 #### What file formats does Schism Tracker recognize?
 
-Use the Source, Luke! Check near the bottom of [include/fmt-types.h](https://github.com/jangler/schismtracker/blob/master/include/fmt-types.h)
+Use the Source, Luke! Check near the bottom of [include/fmt-types.h](https://github.com/schismtracker/schismtracker/blob/master/include/fmt-types.h)
 for a list of each file format.
 
 (And yes, I recognize that this is a completely lame answer, and plan to make a

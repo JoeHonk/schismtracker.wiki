@@ -6,8 +6,8 @@ will be imported into some sort of proper bug tracker.
 Meanwhile, here are a few highlights:
 
 - **Figure out how much of this list is actually up-to-date and add [GitHub
-	issues](https://github.com/jangler/schismtracker/issues) for the outstanding
-	items**
+	issues](https://github.com/schismtracker/schismtracker/issues) for the
+	outstanding items**
 - Fix keyjazz on the instrument list so it plays chords properly
 - Fix the system clipboard integration, as it is rather screwy
 - Fix undo on the pattern editor

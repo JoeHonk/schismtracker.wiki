@@ -17,10 +17,11 @@ well-optimized on many systems.
 
 ## Download
 
-- [Git snapshot](https://github.com/jangler/schismtracker/archive/master.zip)
-  - Straight from the [repository](https://github.com/jangler/schismtracker)
+- [Git snapshot](https://github.com/schismtracker/schismtracker/archive/master.zip)
+	- Straight from the
+		[repository](https://github.com/schismtracker/schismtracker)
 - [Windows, OS X, and Linux
-	builds](https://github.com/jangler/schismtracker/releases)
+	builds](https://github.com/schismtracker/schismtracker/releases)
   - Built from the latest release from this repository
 - [FreeBSD port](http://www.freshports.org/audio/schism/)
   - Port by ehaupt
@@ -38,15 +39,14 @@ well-optimized on many systems.
 
 The bleeding-edge current source can be downloaded with Git:
 
-    git clone https://github.com/jangler/schismtracker.git
+    git clone https://github.com/schismtracker/schismtracker.git
 
 Those interested in development can also point a web browser at [the
-repository](https://github.com/jangler/schismtracker) to browse the source
-tree, change logs, etc.
+repository](https://github.com/schismtracker/schismtracker) to browse the
+source tree, change logs, etc.
 
-You might also want to peruse the build notes for
-[Linux](https://github.com/jangler/schismtracker/blob/master/docs/building_on_linux.md)
-or [Mac OS X](https://github.com/jangler/schismtracker/blob/master/docs/building_on_osx.md).
+You might also want to peruse the build notes for [Linux](https://github.com/schismtracker/schismtracker/blob/master/docs/building_on_linux.md)
+or [Mac OS X](https://github.com/schismtracker/schismtracker/blob/master/docs/building_on_osx.md).
 
 ## Requirements
 
@@ -67,7 +67,7 @@ you are building from source, you will need the following:
 
 - [Frequently Asked Questions](Frequently%20Asked%20Questions)
 - [What to do if it breaks](Reporting%20bugs)
-- [Hidden config file tweaks](https://github.com/jangler/schismtracker/blob/master/docs/configuration.md)
+- [Hidden config file tweaks](https://github.com/schismtracker/schismtracker/blob/master/docs/configuration.md)
 - [TODO list](TODO)
 - [Contributions](Contributions)
 - [Links](Links)

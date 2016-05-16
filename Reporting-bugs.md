@@ -1,5 +1,5 @@
-[The issue tracker](https://github.com/jangler/schismtracker/issues) is where
-you'll want to report bugs. Create a new issue, hopefully with enough
+[The issue tracker](https://github.com/schismtracker/schismtracker/issues) is
+where you'll want to report bugs. Create a new issue, hopefully with enough
 information to track down and reproduce the problem. If *you* can't make it
 happen again, the developers will have little or no chance of finding and
 fixing it.
@@ -59,9 +59,9 @@ probably not very useful for finding bugs.
 	 garbage – lots of numbers and question marks, and nothing else – try `thread
 	 apply all bt` to see what might have been happening elsewhere.
 4. Copy all the output to a text file, and attach that to a post on [the issue
-	 tracker](https://github.com/jangler/schismtracker/issues). Give the usual
-	 details (OS, compiler version, CPU type, blood type, height, etc.) as well
-	 as what you did to cause the crash.
+	 tracker](https://github.com/schismtracker/schismtracker/issues). Give the
+	 usual details (OS, compiler version, CPU type, blood type, height, etc.) as
+	 well as what you did to cause the crash.
 
 If you want to go the extra step, try to narrow down what version introduced
 the problem. This is made somewhat easy in most cases with `git bisect`,
@@ -83,19 +83,20 @@ assuming you used Git to fetch the source.
 7. Repeat steps 4-6 until Git stops and tells you which commit introduced the
 	 problem.
 8. Copy the output and post it on [the issue
-	 tracker](https://github.com/jangler/schismtracker/issues). (If you're really
-	 ambitious, you might want to look through that commit's diff for the cause.)
+	 tracker](https://github.com/schismtracker/schismtracker/issues). (If you're
+	 really ambitious, you might want to look through that commit's diff for the
+	 cause.)
 9. When you're done, `git checkout master` to get back to normal.
 
 #### Making feature requests
 
 You can post suggestions to [the issue
-tracker](https://github.com/jangler/schismtracker/issues) and see what other
-users think. Try to *demonstrate* why it would be useful, in terms of *other
-people* – not-very-convincing clichés like "Schism Tracker is almost perfect,
-*but*..." or "I would use *[feature]* every day" aren't thoroughly helpful. If
-every single "wouldn't it be cool if..." idea was implemented, Schism Tracker
-would become completely useless and bloated.
+tracker](https://github.com/schismtracker/schismtracker/issues) and see what
+other users think. Try to *demonstrate* why it would be useful, in terms of
+*other people* – not-very-convincing clichés like "Schism Tracker is almost
+perfect, *but*..." or "I would use *[feature]* every day" aren't thoroughly
+helpful. If every single "wouldn't it be cool if..." idea was implemented,
+Schism Tracker would become completely useless and bloated.
 
 Some other points that you might want to address:
 

@@ -817,8 +817,8 @@ row after the F1 in the second segment in order to mirror the behavior of the
 first.
 
 Additionally, Impulse Tracker handles shared effect memory in a very strange
-way – see [issue #3](https://github.com/jangler/schismtracker/issues/3) for
-details.
+way – see [issue #3](https://github.com/schismtracker/schismtracker/issues/3)
+for details.
 
 ## Application versions tested
 

@@ -234,7 +234,7 @@ of the note's value.
 <table><tr>
   <td><b>08.</b></td>
   <td>schism</td>
-  <td><del>openmpt</del></td>
+  <td>openmpt</td>
   <td>xmplay</td>
   <td><del>dumb</del></td>
   <td><del>libmodplug</del></td>
@@ -501,7 +501,7 @@ sample retriggering despite having ended.
 <table><tr>
   <td><b>16.</b></td>
   <td>schism</td>
-  <td><del>openmpt</del></td>
+  <td>openmpt</td>
   <td>xmplay</td>
   <td><del>dumb</del></td>
   <td><del>libmodplug</del></td>
@@ -825,7 +825,7 @@ for details.
 For reference, the above results were tested with:
 
 - Schism Tracker 20160513
-- OpenMPT 1.25.02.00
+- OpenMPT 1.26.02.00
 - XMPlay 3.8.2.3
 - DUMB 0.9.3
 - libmodplug 0.8.7 (Linux GStreamer plugin)

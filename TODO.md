@@ -12,7 +12,7 @@ Meanwhile, here are a few highlights:
 - Fix the system clipboard integration, as it is rather screwy
 - Fix undo on the pattern editor
 - Fix adlib "folding" (see
-	[>>>/scdev/4856](http://rigelseven.com/dl/schism-files/sc/12752468805652909.png)
+	[here](http://rigelseven.com/dl/schism-files/sc/12752468805652909.png)
 	for illustration of this)
 - Better handling of stereo samples (loading only left or right are somewhat
 	deficient at the moment)

@@ -1,4 +1,3 @@
-See [Schism Tracker](Schism%20Tracker).
 
 The majority of this wiki's content was transcribed from the schismtracker.org
 wiki, which was presumably written by [Storlek](https://bitbucket.org/Storlek/)
